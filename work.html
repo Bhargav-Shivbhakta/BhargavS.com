@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Work & Research — Bhargav Shivbhakta</title>
+  <meta name="description" content="Featured projects and publications by Bhargav Shivbhakta across Backend, Data Engineering, and Applied AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Home">
+      <span class="brand__mark">B</span>
+      <span class="brand__text">Bhargav Shivbhakta</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="work.html" aria-current="page">Work & Research</a>
+      <a href="experience.html">Experience</a>
+      <a href="contact.html">Get in touch</a>
+      <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <button class="btn btn--ghost" type="button" data-theme-toggle aria-pressed="false" title="Toggle dark mode">
+        Theme
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="content" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="sectionHead">
+        <h1 class="h2 reveal">Work & Research</h1>
+        <p class="hint reveal" style="transition-delay:.03s">
+          Featured builds + peer-reviewed writing. Filter, skim, then dive.
+        </p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs reveal" style="transition-delay:.06s">
+        <button class="tabBtn" type="button" data-tab="projects" aria-selected="true">Projects</button>
+        <button class="tabBtn" type="button" data-tab="publications" aria-selected="false">Publications</button>
+      </div>
+
+      <!-- ===================== PROJECTS ===================== -->
+      <section data-tab-panel="projects">
+        <!-- Featured -->
+        <div class="sectionHead" style="margin-top:6px;">
+          <h2 class="h2 reveal">Featured</h2>
+          <p class="hint reveal" style="transition-delay:.03s">High-signal projects (more coming).</p>
+        </div>
+
+        <div class="featureGrid">
+          <article class="featureCard shine reveal">
+            <div class="featureMedia">
+              <img src="assets/thumbs/project1.svg" alt="" />
+            </div>
+            <div class="featureBody">
+              <h3 class="featureTitle">Distributed Task Processing Service</h3>
+              <p class="featureDesc">Async job scheduling with DB leasing, concurrency-safe workers, retries, idempotency, and benchmarks.</p>
+              <div class="featureMeta">
+                <span class="badge">Systems</span>
+                <span class="badge">Concurrency</span>
+                <span class="badge">Reliability</span>
+              </div>
+              <div class="projectActions" style="margin-top:12px;">
+                <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn" href="#" target="_blank" rel="noopener">Case study</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="featureCard shine reveal" style="transition-delay:.03s">
+            <div class="featureMedia">
+              <img src="assets/thumbs/project2.svg" alt="" />
+            </div>
+            <div class="featureBody">
+              <h3 class="featureTitle">AI Health & Nutrition Data Platform</h3>
+              <p class="featureDesc">Recipe-scale search: embeddings + ANN (FAISS), &lt;10ms retrieval, compression wins, and a clean UI.</p>
+              <div class="featureMeta">
+                <span class="badge">ETL</span>
+                <span class="badge">Vector Search</span>
+                <span class="badge">Serving</span>
+              </div>
+              <div class="projectActions" style="margin-top:12px;">
+                <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn" href="#" target="_blank" rel="noopener">Write-up</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="featureCard shine reveal" style="transition-delay:.06s">
+            <div class="featureMedia">
+              <img src="assets/thumbs/project3.svg" alt="" />
+            </div>
+            <div class="featureBody">
+              <h3 class="featureTitle">AI Deepfake / Image Forgery Detection</h3>
+              <p class="featureDesc">Detection system + research-backed approach (review + implementation track).</p>
+              <div class="featureMeta">
+                <span class="badge">CNN</span>
+                <span class="badge">Evaluation</span>
+                <span class="badge">Security</span>
+              </div>
+              <div class="projectActions" style="margin-top:12px;">
+                <a class="btn btn--ghost" href="#publications">Related papers</a>
+                <a class="btn" href="#" target="_blank" rel="noopener">Case study</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="rule"></div>
+
+        <!-- Filterable list (pillars) -->
+        <div class="sectionHead">
+          <h2 class="h2 reveal">Explore by pillar</h2>
+          <p class="hint reveal" style="transition-delay:.03s">Hover for details. Click to keep open.</p>
+        </div>
+
+        <div class="filterBar reveal" data-filter-root style="transition-delay:.06s">
+          <button class="pill is-active" type="button" data-filter="all">All</button>
+          <button class="pill" type="button" data-filter="systems">Systems</button>
+          <button class="pill" type="button" data-filter="data">Data</button>
+          <button class="pill" type="button" data-filter="ml">ML</button>
+          <button class="pill" type="button" data-filter="iot">IoT</button>
+
+          <label class="search" aria-label="Search projects and publications">
+            <span>⌕</span>
+            <input data-search type="search" placeholder="Search titles, keywords…" />
+          </label>
+
+          <!-- Items below are within same root so pills/search can hide them -->
+          <div style="display:none;"></div>
+        </div>
+
+        <div class="pillarGrid" data-filter-root>
+          <!-- Backend & Systems -->
+          <article class="pillarCard reveal" tabindex="0" data-item data-tags="systems,all">
+            <div class="pillarTop" style="display:flex; gap:14px; align-items:flex-start;">
+              <div class="pillarMedia" aria-hidden="true">
+                <img src="assets/pillars/backend.svg" alt="" />
+              </div>
+
+              <div style="flex:1; min-width:0;">
+                <div class="pillarKicker" style="letter-spacing:.18em; text-transform:uppercase; color:var(--muted); font-size:13px; font-weight:900;">Pillar 01</div>
+                <div class="pillarTitle" style="font-weight:950; font-size:20px; margin-top:2px;">Backend & Systems</div>
+                <div class="pillarSub" style="color:var(--muted); font-size:16px; margin-top:6px; line-height:1.65;">
+                  Reliability, concurrency, performance, and clean delivery.
+                </div>
+              </div>
+
+              <div class="pillarHint" style="color:var(--muted2); font-weight:900; letter-spacing:.12em; text-transform:uppercase; font-size:12px;">Hover</div>
+            </div>
+
+            <div class="pillarReveal" aria-hidden="true">
+              <div class="pillarInner">
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">Distributed Task Processing Service</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">DB-backed leasing, concurrency-safe workers, retries, idempotency, benchmarking.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">Async jobs • Reliability • Concurrency • Performance</div>
+                  <div class="projActions" style="margin-top:10px;">
+                    <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn" href="#" target="_blank" rel="noopener">Case study</a>
+                  </div>
+                </div>
+
+                <div class="rule"></div>
+
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">MindMaze (Quiz Platform)</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">Quiz + practice platform with question bank, scoring, and deployment.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">Full-stack • Auth/RBAC • DB design • Deployment</div>
+                  <div class="projActions" style="margin-top:10px;">
+                    <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn" href="#" target="_blank" rel="noopener">Demo</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Data -->
+          <article class="pillarCard reveal" tabindex="0" data-item data-tags="data,all" style="transition-delay:.03s">
+            <div class="pillarTop" style="display:flex; gap:14px; align-items:flex-start;">
+              <div class="pillarMedia" aria-hidden="true">
+                <img src="assets/pillars/data.svg" alt="" />
+              </div>
+
+              <div style="flex:1; min-width:0;">
+                <div class="pillarKicker" style="letter-spacing:.18em; text-transform:uppercase; color:var(--muted); font-size:13px; font-weight:900;">Pillar 02</div>
+                <div class="pillarTitle" style="font-weight:950; font-size:20px; margin-top:2px;">Data Engineering</div>
+                <div class="pillarSub" style="color:var(--muted); font-size:16px; margin-top:6px; line-height:1.65;">
+                  Pipelines, modeling, metrics, and decision-ready outputs.
+                </div>
+              </div>
+
+              <div class="pillarHint" style="color:var(--muted2); font-weight:900; letter-spacing:.12em; text-transform:uppercase; font-size:12px;">Hover</div>
+            </div>
+
+            <div class="pillarReveal" aria-hidden="true">
+              <div class="pillarInner">
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">AI Health & Nutrition Data Platform</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">Embeddings + ANN (FAISS), fast retrieval, compression, Streamlit UI.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">ETL • Vector search • Optimization • Serving</div>
+                </div>
+                <div class="rule"></div>
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">E-Commerce Revenue & Retention Analytics</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">Cohort retention, segmentation, KPI dashboards, and modeling.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">SQL • Modeling • BI • Retention</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ML -->
+          <article class="pillarCard reveal" tabindex="0" data-item data-tags="ml,all" style="transition-delay:.06s">
+            <div class="pillarTop" style="display:flex; gap:14px; align-items:flex-start;">
+              <div class="pillarMedia" aria-hidden="true">
+                <img src="assets/pillars/ml.svg" alt="" />
+              </div>
+
+              <div style="flex:1; min-width:0;">
+                <div class="pillarKicker" style="letter-spacing:.18em; text-transform:uppercase; color:var(--muted); font-size:13px; font-weight:900;">Pillar 03</div>
+                <div class="pillarTitle" style="font-weight:950; font-size:20px; margin-top:2px;">Applied ML</div>
+                <div class="pillarSub" style="color:var(--muted); font-size:16px; margin-top:6px; line-height:1.65;">
+                  Models, evaluation, and implementation details that hold up.
+                </div>
+              </div>
+
+              <div class="pillarHint" style="color:var(--muted2); font-weight:900; letter-spacing:.12em; text-transform:uppercase; font-size:12px;">Hover</div>
+            </div>
+
+            <div class="pillarReveal" aria-hidden="true">
+              <div class="pillarInner">
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">Mood Prediction & Recommendation</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">ML-based mood prediction + personalized activity recommendation.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">Feature engineering • ML • Recs</div>
+                  <div class="projActions" style="margin-top:10px;">
+                    <a class="btn btn--ghost" href="#publications">Related papers</a>
+                  </div>
+                </div>
+                <div class="rule"></div>
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">Crop Prediction (Weather → ML)</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">ML models using weather/soil features to recommend crops.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">Data • Modeling • Evaluation</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- IoT / Systems -->
+          <article class="pillarCard reveal" tabindex="0" data-item data-tags="iot,all" style="transition-delay:.09s">
+            <div class="pillarTop" style="display:flex; gap:14px; align-items:flex-start;">
+              <div class="pillarMedia" aria-hidden="true">
+                <img src="assets/pillars/systems.svg" alt="" />
+              </div>
+
+              <div style="flex:1; min-width:0;">
+                <div class="pillarKicker" style="letter-spacing:.18em; text-transform:uppercase; color:var(--muted); font-size:13px; font-weight:900;">Pillar 04</div>
+                <div class="pillarTitle" style="font-weight:950; font-size:20px; margin-top:2px;">IoT & Sustainable Systems</div>
+                <div class="pillarSub" style="color:var(--muted); font-size:16px; margin-top:6px; line-height:1.65;">
+                  Monitoring, resource efficiency, and real-world constraints.
+                </div>
+              </div>
+
+              <div class="pillarHint" style="color:var(--muted2); font-weight:900; letter-spacing:.12em; text-transform:uppercase; font-size:12px;">Hover</div>
+            </div>
+
+            <div class="pillarReveal" aria-hidden="true">
+              <div class="pillarInner">
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">Smart Water Management System</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">AI + IoT system for usage monitoring and efficiency improvements.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">IoT • Monitoring • Analytics</div>
+                </div>
+                <div class="rule"></div>
+                <div class="proj">
+                  <div class="projName" style="font-weight:950; font-size:16px;">Smart Crop Plantation System</div>
+                  <div class="projDesc" style="color:var(--muted); font-size:16px; margin-top:6px;">Scheduling + optimization for improved crop yield.</div>
+                  <div class="projMeta" style="color:var(--muted2); font-size:14px; margin-top:6px;">Applied ML • Planning • Evaluation</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="rule"></div>
+
+        <p class="note reveal" style="transition-delay:.12s">
+          Want role-specific mapping? Send a job link and I’ll reply with the most relevant work.
+          <a class="uLink" href="contact.html">Get in touch</a>.
+        </p>
+      </section>
+
+      <!-- ===================== PUBLICATIONS ===================== -->
+      <section id="publications" data-tab-panel="publications" hidden>
+        <div class="sectionHead" style="margin-top:6px;">
+          <h2 class="h2 reveal">Publications</h2>
+          <p class="hint reveal" style="transition-delay:.03s">
+            Full list hosted on ResearchGate. Skim by topic below.
+          </p>
+        </div>
+
+        <div class="card card--flat reveal" style="padding:16px 18px; margin-top:10px;">
+          <p class="note" style="margin:0;">
+            ResearchGate profile:
+            <a class="uLink" href="https://www.researchgate.net/profile/Bhargav-Shivbhakta" target="_blank" rel="noopener">Bhargav Shivbhakta</a>
+          </p>
+        </div>
+
+        <div class="pubGrid" style="margin-top:14px;">
+          <!-- Deepfake -->
+          <article class="pubItem reveal">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Review on Different Image Forgery Detection Techniques & Methods</h3>
+                <div class="pubMeta">Apr 2024 • Image forensics • Deepfake detection</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/380456129_Review_on_Different_Image_Forgery_Detection_Techniques_Methods" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Crop Prediction -->
+          <article class="pubItem reveal" style="transition-delay:.03s">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Crop Prediction System from the Weather Data Using Machine Learning</h3>
+                <div class="pubMeta">Sep 2024 • Agriculture • Weather data • ML</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/384263391_Crop_Prediction_System_from_the_Weather_Data_Using_Machine_Learning" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Crop Review -->
+          <article class="pubItem reveal" style="transition-delay:.06s">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Comprehensive Review of Crop Prediction Techniques Using Weather Data and ML</h3>
+                <div class="pubMeta">Sep 2024 • Survey • Predictive models</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/384264070_Comprehensive_Review_of_Crop_Prediction_Techniques_Using_Weather_Data_and_Machine_Learning_Approaches" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Water review -->
+          <article class="pubItem reveal" style="transition-delay:.09s">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Advanced Technologies for Sustainable Water Management: A Comprehensive Review</h3>
+                <div class="pubMeta">Sep 2024 • IoT • ML • Sustainability</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/384264092_Advanced_Technologies_for_Sustainable_Water_management_A_Comprehensive_Review" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Water usage -->
+          <article class="pubItem reveal">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Water Quality Monitoring and Measures of Water Usage in Homes</h3>
+                <div class="pubMeta">Sep 2024 • Water monitoring • Home systems</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/384264234_Water_Quality_monitoring_and_measures_of_water_usage_in_homes" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mood review -->
+          <article class="pubItem reveal" style="transition-delay:.03s">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Advancements and Challenges in Mood Prediction and Recommendation Systems</h3>
+                <div class="pubMeta">Sep 2024 • Recommenders • Mental health</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/383988963_Advancements_and_Challenges_in_Mood_Prediction_and_Recommendation_Systems_A_Comprehensive_Review" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mood implementation -->
+          <article class="pubItem reveal" style="transition-delay:.06s">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Machine Learning based Mood Prediction and Recommendation System</h3>
+                <div class="pubMeta">Sep 2024 • ML • Recommendations</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/384000327_Machine_Learning_based_Mood_Prediction_and_Recommendation_System" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Solar -->
+          <article class="pubItem reveal" style="transition-delay:.09s">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Solar-Powered Grass Trimmer: Advancing Lawn Care with Bluetooth Connectivity</h3>
+                <div class="pubMeta">May 2024 • Sustainability • Connected hardware</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/384264429_Solar-Powered_Grass_Trimmer_Advancing_Lawn_Care_with_Bluetooth_Connectivity" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Solar dev -->
+          <article class="pubItem reveal">
+            <div class="pubTop">
+              <div class="pubThumb"><img src="assets/thumbs/paper.svg" alt="" /></div>
+              <div>
+                <h3 class="pubTitle">Recent Development in Solar-Powered Grass Trimmer and Lawn Care Technology</h3>
+                <div class="pubMeta">Apr 2024 • Review • Solar lawn care</div>
+                <div class="projectActions" style="margin-top:10px;">
+                  <a class="btn btn--ghost" href="https://www.researchgate.net/publication/380439011_Recent_Development_in_Solar-Powered_Grass_Trimmer_and_Lawn_Care_Technology" target="_blank" rel="noopener">Read</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="rule"></div>
+
+        <p class="note reveal" style="transition-delay:.12s">
+          For citations, collaboration, or project context: <a class="uLink" href="contact.html">Get in touch</a>.
+        </p>
+      </section>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© <span id="year"></span> Bhargav Shivbhakta</div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a class="uLink" href="index.html">Home</a>
+        <a class="uLink" href="experience.html">Experience</a>
+        <a class="uLink" href="contact.html">Get in touch</a>
+      </div>
+      <div class="footerQuote">
+        “You will get all you want in life, if you help enough other people get what they want.” — Zig Ziglar
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script src="scripts/main.js" defer></script>
+</body>
+</html>
